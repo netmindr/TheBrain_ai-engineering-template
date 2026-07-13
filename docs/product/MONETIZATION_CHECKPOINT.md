@@ -1,0 +1,6 @@
+- How does this help Fisher Pest Solutions?
+- Who else has the same problem?
+- What part is reusable?
+- What evidence would justify selling it?
+- What would prevent another business from adopting it?
+- Is this a feature, service, standalone product, or platform component?

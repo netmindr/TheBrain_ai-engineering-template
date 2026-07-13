@@ -1,0 +1,1 @@
+Assumptions that must eventually be validated
